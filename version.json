@@ -1,5 +1,5 @@
 ﻿{
     "url":  "https://raw.githubusercontent.com/Aisaka01222/xijing-wentongguan/main/%E8%A5%BF%E4%BA%AC%E6%96%87%E5%90%8C%E9%A6%86-%E5%88%86%E4%BA%AB%E5%8C%85.zip",
-    "version":  "0.9.3",
-    "notes":  "新版本：默认自带更新检查仓库与反馈入口；新增悬浮窗关闭按钮；字幕与中文字幕细节优化。"
+    "version":  "0.9.5",
+    "notes":  "新增字幕背景透明度滑块；OCR 拼写纠正与同行合并；更新检查与反馈默认指向仓库。"
 }
